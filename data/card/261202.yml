@@ -1,0 +1,153 @@
+about:
+  description: "cliamp - Terminal music player inspired by winamp "
+  license: MIT
+  homepage: http://www.cliamp.stream
+  head: 0e3d15b
+  archived: false
+  latestVersion: "v2.5.0"
+  latestRelease: "v2.5.0"
+  latestPrerelease: "v2.0.0-rc.2"
+  collectedAt: 2026-12-02T22:33:06Z
+timeline:
+  created: 2026-02-24
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 2026-08-26
+popularity:
+  star: 4738
+  watcher: 16
+  fork: 360
+  release: 164
+  contributor: 139
+  pullRequest: 486
+  issue: 280
+language:
+  Go: 5472481
+  Nix: 5536
+  Lua: 5303
+  Makefile: 2232
+totalBytes: 5485552
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 3
+    mergedPR: 43
+    openPR: 11
+    closedIssue: 17
+    openIssue: 9
+    commit: 107
+  last60d:
+    since: 2026-10-03
+    release: 3
+    mergedPR: 76
+    openPR: 14
+    closedIssue: 32
+    openIssue: 17
+    commit: 186
+  last90d:
+    since: 2026-09-03
+    release: 6
+    mergedPR: 155
+    openPR: 18
+    closedIssue: 66
+    openIssue: 26
+    commit: 937
+  last180d:
+    since: 2026-06-05
+    release: 21
+    mergedPR: 232
+    openPR: 19
+    closedIssue: 126
+    openIssue: 36
+    commit: 1276
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 338
+    openPR: 19
+    closedIssue: 236
+    openIssue: 44
+    commit: 1796
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 338
+    openPR: 19
+    closedIssue: 236
+    openIssue: 44
+    commit: 1966
+total:
+  release: 164
+  mergedPR: 338
+  openPR: 19
+  closedIssue: 236
+  openIssue: 44
+  commit: 1966
+---
+path: /home/runner/.x-repo/github.com/bjarneo/cliamp
+collectedAt: 2026-12-02T22:33:10Z
+loc:
+  Go:
+    code: 199971
+    comments: 16572
+    blanks: 18579
+    files: 855
+  Html:
+    code: 1010
+    comments: 8
+    blanks: 15
+    files: 1
+  Svg:
+    code: 282
+    comments: 2
+    blanks: 0
+    files: 6
+  Sh:
+    code: 178
+    comments: 9
+    blanks: 21
+    files: 1
+  Nix:
+    code: 163
+    comments: 23
+    blanks: 15
+    files: 2
+  Toml:
+    code: 157
+    comments: 16
+    blanks: 0
+    files: 23
+  Lua:
+    code: 147
+    comments: 21
+    blanks: 21
+    files: 4
+  Makefile:
+    code: 47
+    comments: 7
+    blanks: 20
+    files: 1
+  Xml:
+    code: 8
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5022
+    blanks: 1932
+    files: 40
+  Text:
+    code: 0
+    comments: 150
+    blanks: 1
+    files: 3
+total:
+  code: 202925
+  comments: 21985
+  blanks: 20713
+  files: 937
+---
+
+---
