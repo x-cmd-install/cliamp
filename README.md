@@ -14,12 +14,12 @@ x install cliamp
 
 ## Code insight
 
-Total: **198,349** lines of code across **853** files in the top 5 languages.
+Total: **201,963** lines of code across **865** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 196,366 | 16,200 | 18,264 | 843 |
-| Html | 1,001 | 8 | 15 | 1 |
+| Go | 199,971 | 16,572 | 18,579 | 855 |
+| Html | 1,010 | 8 | 15 | 1 |
 | Svg | 282 | 2 | 0 | 6 |
 | Sh | 178 | 9 | 21 | 1 |
 | Nix | 163 | 23 | 15 | 2 |
@@ -32,40 +32,40 @@ Total: **198,349** lines of code across **853** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.4.1` (2026-11-12)
-- **Last commit**: 2026-12-01
+- **Latest**: `v2.5.0` (2026-12-01)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 4,730 · **Forks**: 359 · **Open issues**: 278 · **Contributors**: 138
+- **Stars**: 4,738 · **Forks**: 360 · **Open issues**: 280 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 336 · **Open PRs**: 19 · **Closed issues**: 235 · **Open issues**: 43 · **Commits**: 1961
+- **Releases**: 164 · **Merged PRs**: 338 · **Open PRs**: 19 · **Closed issues**: 236 · **Open issues**: 44 · **Commits**: 1966
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 41 | 11 | 16 | 8 | 103 |
-| last60d | 2026-10-02 | 2 | 74 | 15 | 32 | 17 | 182 |
-| 90d | 2026-09-02 | 6 | 153 | 18 | 66 | 26 | 933 |
-| last180d | 2026-06-04 | 21 | 230 | 19 | 125 | 35 | 1272 |
-| 360d | 2025-12-06 | 100 | 336 | 19 | 235 | 43 | 1792 |
-| last720d | 2024-12-11 | 100 | 336 | 19 | 235 | 43 | 1961 |
+| 30d | 2026-11-02 | 3 | 43 | 11 | 17 | 9 | 107 |
+| last60d | 2026-10-03 | 3 | 76 | 14 | 32 | 17 | 186 |
+| 90d | 2026-09-03 | 6 | 155 | 18 | 66 | 26 | 937 |
+| last180d | 2026-06-05 | 21 | 232 | 19 | 126 | 36 | 1276 |
+| 360d | 2025-12-07 | 100 | 338 | 19 | 236 | 44 | 1796 |
+| last720d | 2024-12-12 | 100 | 338 | 19 | 236 | 44 | 1966 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/checksums.txt) | 524 B | `other` |
-| [cliamp-darwin-amd64](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-amd64) | 70.5 MiB | `native/darwin/x64` |
-| [cliamp-darwin-arm64](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-arm64) | 66.0 MiB | `native/darwin/arm64` |
-| [cliamp-linux-amd64](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-amd64) | 70.1 MiB | `native/linux/x64` |
-| [cliamp-linux-arm64](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-arm64) | 66.4 MiB | `native/linux/arm64` |
-| [cliamp-windows-amd64.exe](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-windows-amd64.exe) | 70.8 MiB | `native/win/x64` |
-| [cliamp-windows-amd64.zip](https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-windows-amd64.zip) | 22.6 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/checksums.txt) | 524 B | `other` |
+| [cliamp-darwin-amd64](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-darwin-amd64) | 72.0 MiB | `native/darwin/x64` |
+| [cliamp-darwin-arm64](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-darwin-arm64) | 67.3 MiB | `native/darwin/arm64` |
+| [cliamp-linux-amd64](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-linux-amd64) | 71.5 MiB | `native/linux/x64` |
+| [cliamp-linux-arm64](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-linux-arm64) | 67.7 MiB | `native/linux/arm64` |
+| [cliamp-windows-amd64.exe](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-windows-amd64.exe) | 72.2 MiB | `native/win/x64` |
+| [cliamp-windows-amd64.zip](https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-windows-amd64.zip) | 23.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:55:41Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:33:32Z._
