@@ -84,9 +84,9 @@
 - repo: nix_unstable
   srcname: cliamp
   visiblename: cliamp
-  version: 2.4.0
+  version: 2.5.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal Winamp - a retro terminal music player inspired by Winamp 2.x
   maintainers:
     - git+nixpkgs@mar.in
