@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 524,
       "digest": "sha256:a5e4f1ad2b5f7f0f0ef637a52b97805f41b1df1d71fb0a5d4c227975f5c4958c",
-      "download_count": 124,
+      "download_count": 191,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:29Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 36961096,
       "digest": "sha256:dd243d6fd525df8321aa79653774aea0c51178765c6966af839dab57169e652d",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:31Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 33670834,
       "digest": "sha256:96a9ae972c0adbb14ac848e1d0f605408a02db03d5e04726083b96ce1bd6089a",
-      "download_count": 626,
+      "download_count": 898,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:31Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 36771160,
       "digest": "sha256:eea044fd1bab76b285ee3ea8f94c1896a985f031dfb4a984307d8e858cdd86d2",
-      "download_count": 392,
+      "download_count": 685,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:30Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 34408224,
       "digest": "sha256:63c2c5301ddb373bfc67144b0a77c06006d7f9f86ecab838a480ab792d792f98",
-      "download_count": 27,
+      "download_count": 32,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:31Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 36608512,
       "digest": "sha256:57976bec36a29a78ba0b4b7a381e2513c5327494221a5662bba7f47843afdc41",
-      "download_count": 30,
+      "download_count": 43,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:30Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13644733,
       "digest": "sha256:f5d5a9626fc42ccaf09d64252193b959d27e540f41554f36f30235dc7595be12",
-      "download_count": 93,
+      "download_count": 138,
       "created_at": "2026-12-15T13:33:28Z",
       "updated_at": "2026-12-15T13:33:29Z",
       "browser_download_url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.zip"
