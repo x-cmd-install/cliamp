@@ -14,13 +14,13 @@ x install cliamp
 
 ## Code insight
 
-Total: **193,983** lines of code across **850** files in the top 5 languages.
+Total: **193,997** lines of code across **850** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 187,881 | 15,438 | 16,852 | 820 |
 | Json | 4,024 | 0 | 0 | 17 |
-| TypeScript | 604 | 14 | 20 | 9 |
+| TypeScript | 618 | 14 | 20 | 9 |
 | JavaScript | 576 | 8 | 12 | 3 |
 | Sh | 178 | 9 | 21 | 1 |
 
@@ -38,22 +38,22 @@ Total: **193,983** lines of code across **850** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,814 · **Forks**: 364 · **Open issues**: 291 · **Contributors**: 144
+- **Stars**: 4,818 · **Forks**: 365 · **Open issues**: 291 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 358 · **Open PRs**: 9 · **Closed issues**: 270 · **Open issues**: 21 · **Commits**: 2089
+- **Releases**: 167 · **Merged PRs**: 361 · **Open PRs**: 8 · **Closed issues**: 271 · **Open issues**: 20 · **Commits**: 2096
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 4 | 38 | 5 | 17 | 8 | 191 |
-| last60d | 2026-10-17 | 6 | 83 | 5 | 38 | 9 | 278 |
-| 90d | 2026-09-17 | 7 | 130 | 6 | 74 | 13 | 969 |
-| last180d | 2026-06-19 | 23 | 250 | 9 | 151 | 18 | 1379 |
-| 360d | 2025-12-21 | 100 | 358 | 9 | 270 | 21 | 1916 |
-| last720d | 2024-12-26 | 100 | 358 | 9 | 270 | 21 | 2089 |
+| 30d | 2026-11-17 | 4 | 41 | 4 | 18 | 7 | 195 |
+| last60d | 2026-10-18 | 6 | 85 | 4 | 38 | 7 | 282 |
+| 90d | 2026-09-18 | 7 | 131 | 5 | 73 | 12 | 973 |
+| last180d | 2026-06-20 | 23 | 253 | 8 | 152 | 17 | 1383 |
+| 360d | 2025-12-22 | 100 | 361 | 8 | 271 | 20 | 1920 |
+| last720d | 2024-12-27 | 100 | 361 | 8 | 271 | 20 | 2096 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:44:03Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:48:24Z._
