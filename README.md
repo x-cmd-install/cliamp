@@ -14,11 +14,11 @@ x install cliamp
 
 ## Code insight
 
-Total: **194,704** lines of code across **856** files in the top 5 languages.
+Total: **201,271** lines of code across **881** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 188,588 | 16,149 | 16,914 | 826 |
+| Go | 195,155 | 16,971 | 17,335 | 851 |
 | Json | 4,024 | 0 | 0 | 17 |
 | TypeScript | 618 | 14 | 20 | 9 |
 | JavaScript | 576 | 8 | 12 | 3 |
@@ -33,27 +33,27 @@ Total: **194,704** lines of code across **856** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.0.2` (2026-12-15)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 4,826 · **Forks**: 366 · **Open issues**: 290 · **Contributors**: 145
+- **Stars**: 4,827 · **Forks**: 366 · **Open issues**: 292 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 365 · **Open PRs**: 6 · **Closed issues**: 269 · **Open issues**: 21 · **Commits**: 2115
+- **Releases**: 167 · **Merged PRs**: 388 · **Open PRs**: 5 · **Closed issues**: 291 · **Open issues**: 1 · **Commits**: 2185
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 45 | 2 | 15 | 8 | 208 |
-| last60d | 2026-10-20 | 6 | 86 | 2 | 38 | 8 | 295 |
-| 90d | 2026-09-20 | 7 | 130 | 3 | 71 | 13 | 986 |
-| last180d | 2026-06-22 | 23 | 257 | 6 | 150 | 18 | 1393 |
-| 360d | 2025-12-24 | 100 | 365 | 6 | 269 | 21 | 1930 |
-| last720d | 2024-12-29 | 100 | 365 | 6 | 269 | 21 | 2115 |
+| 30d | 2026-11-20 | 4 | 66 | 2 | 21 | 1 | 224 |
+| last60d | 2026-10-21 | 6 | 107 | 2 | 43 | 1 | 320 |
+| 90d | 2026-09-21 | 7 | 151 | 3 | 81 | 1 | 1006 |
+| last180d | 2026-06-23 | 23 | 280 | 5 | 168 | 1 | 1441 |
+| 360d | 2025-12-25 | 100 | 388 | 5 | 291 | 1 | 1981 |
+| last720d | 2024-12-30 | 100 | 388 | 5 | 291 | 1 | 2185 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:57:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:08Z._
