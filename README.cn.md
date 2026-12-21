@@ -14,11 +14,11 @@ x install cliamp
 
 ## 代码洞察
 
-合计: **201,271** 行代码（覆盖前 5 种语言、共 **881** 个文件）。
+合计: **216,175** 行代码（覆盖前 5 种语言、共 **910** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 195,155 | 16,971 | 17,335 | 851 |
+| Go | 210,059 | 17,305 | 18,424 | 880 |
 | Json | 4,024 | 0 | 0 | 17 |
 | TypeScript | 618 | 14 | 20 | 9 |
 | JavaScript | 576 | 8 | 12 | 3 |
@@ -32,40 +32,42 @@ x install cliamp
 
 ## 发布
 
-- **最新版本**: `v3.0.2` (2026-12-15)
-- **最近提交**: 2026-12-19
-- **Release 含资产**: 7 个
+- **最新版本**: `v3.1.0` (2026-12-20)
+- **最近提交**: 2026-12-20
+- **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 4,827 · **Fork**: 366 · **开放 issue**: 292 · **贡献者**: 147
+- **Star**: 4,828 · **Fork**: 366 · **开放 issue**: 292 · **贡献者**: 147
 
 ## 累计统计
 
-- **发布数**: 167 · **已合并 PR**: 388 · **开放 PR**: 5 · **已关闭 issue**: 291 · **开放 issue**: 1 · **提交数**: 2185
+- **发布数**: 168 · **已合并 PR**: 398 · **开放 PR**: 3 · **已关闭 issue**: 291 · **开放 issue**: 1 · **提交数**: 2224
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 66 | 2 | 21 | 1 | 224 |
-| last60d | 2026-10-21 | 6 | 107 | 2 | 43 | 1 | 320 |
-| 90d | 2026-09-21 | 7 | 151 | 3 | 81 | 1 | 1006 |
-| last180d | 2026-06-23 | 23 | 280 | 5 | 168 | 1 | 1441 |
-| 360d | 2025-12-25 | 100 | 388 | 5 | 291 | 1 | 1981 |
-| last720d | 2024-12-30 | 100 | 388 | 5 | 291 | 1 | 2185 |
+| 30d | 2026-11-21 | 5 | 76 | 0 | 20 | 1 | 253 |
+| last60d | 2026-10-22 | 7 | 112 | 0 | 43 | 1 | 349 |
+| 90d | 2026-09-22 | 8 | 157 | 1 | 77 | 1 | 1035 |
+| last180d | 2026-06-24 | 24 | 289 | 3 | 168 | 1 | 1470 |
+| 360d | 2025-12-26 | 100 | 398 | 3 | 291 | 1 | 2010 |
+| last720d | 2024-12-31 | 100 | 398 | 3 | 291 | 1 | 2224 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/checksums.txt) | 524 B | `other` |
-| [cliamp-darwin-amd64](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-darwin-amd64) | 35.2 MiB | `native/darwin/x64` |
-| [cliamp-darwin-arm64](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-darwin-arm64) | 32.1 MiB | `native/darwin/arm64` |
-| [cliamp-linux-amd64](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-linux-amd64) | 35.1 MiB | `native/linux/x64` |
-| [cliamp-linux-arm64](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-linux-arm64) | 32.8 MiB | `native/linux/arm64` |
-| [cliamp-windows-amd64.exe](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.exe) | 34.9 MiB | `native/win/x64` |
-| [cliamp-windows-amd64.zip](https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.zip) | 13.0 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/checksums.txt) | 706 B | `other` |
+| [cliamp-darwin-amd64](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-darwin-amd64) | 36.1 MiB | `native/darwin/x64` |
+| [cliamp-darwin-arm64](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-darwin-arm64) | 32.9 MiB | `native/darwin/arm64` |
+| [cliamp-linux-amd64](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-linux-amd64) | 36.0 MiB | `native/linux/x64` |
+| [cliamp-linux-arm64](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-linux-arm64) | 33.6 MiB | `native/linux/arm64` |
+| [cliamp-windows-amd64.exe](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-amd64.exe) | 67.7 MiB | `native/win/x64` |
+| [cliamp-windows-amd64.zip](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-amd64.zip) | 23.0 MiB | `native/win/x64` |
+| [cliamp-windows-arm64.exe](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.exe) | 64.7 MiB | `native/win/arm64` |
+| [cliamp-windows-arm64.zip](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.zip) | 20.9 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -76,4 +78,4 @@ cliamp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:46:09Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:16:36Z._
