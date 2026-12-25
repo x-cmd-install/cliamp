@@ -5,9 +5,9 @@
     - cliamp-debuginfo
     - cliamp-desktop
   visiblename: cliamp
-  version: 2.4.1
-  origversion: 2.4.1-alt1
-  status: outdated
+  version: 3.1.0
+  origversion: 3.1.0-alt1
+  status: newest
   summary: Retro terminal music player
   maintainers:
     - medovi@altlinux.org
@@ -19,8 +19,8 @@
   srcname: cliamp
   binname: cliamp
   visiblename: cliamp
-  version: 3.0.2
-  origversion: 3.0.2-1
+  version: 3.1.0
+  origversion: 3.1.0-1
   status: newest
   summary: A retro terminal music player inspired by Winamp 2.x
   maintainers:
@@ -31,9 +31,9 @@
   srcname: cliamp-bin
   binname: cliamp-bin
   visiblename: cliamp-bin
-  version: 3.0.1
-  origversion: 3.0.1-1
-  status: outdated
+  version: 3.1.0
+  origversion: 3.1.0-1
+  status: newest
   summary: A retro terminal music player inspired by Winamp 2.x
   maintainers:
     - dominiquini@aur
@@ -96,8 +96,33 @@
   subrepo: main
   binname: cliamp
   visiblename: cliamp
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: cliamp
+  binname: cliamp
+  visiblename: cliamp
+  version: 3.1.0
+  origversion: 3.1.0-1
+  status: newest
+  summary: A retro terminal music player inspired by Winamp 2.x
+  maintainers:
+    - bjarneo@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: cliamp-bin
+  binname: cliamp-bin
+  visiblename: cliamp-bin
+  version: 3.1.0
+  origversion: 3.1.0-1
+  status: newest
+  summary: A retro terminal music player inspired by Winamp 2.x
+  maintainers:
+    - dominiquini@aur
+    - bjarneo@aur
   licenses:
     - MIT
