@@ -14,13 +14,13 @@ x install cliamp
 
 ## Code insight
 
-Total: **256,767** lines of code across **1032** files in the top 5 languages.
+Total: **261,294** lines of code across **1048** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 250,521 | 21,870 | 21,050 | 1001 |
+| Go | 255,041 | 22,200 | 21,337 | 1017 |
 | Json | 4,025 | 0 | 0 | 18 |
-| TypeScript | 676 | 31 | 20 | 9 |
+| TypeScript | 683 | 31 | 20 | 9 |
 | JavaScript | 577 | 11 | 12 | 3 |
 | Sh | 234 | 17 | 26 | 1 |
 
@@ -33,27 +33,27 @@ Total: **256,767** lines of code across **1032** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.1.0` (2026-12-20)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 4,854 · **Forks**: 372 · **Open issues**: 295 · **Contributors**: 147
+- **Stars**: 4,860 · **Forks**: 371 · **Open issues**: 295 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 168 · **Merged PRs**: 400 · **Open PRs**: 10 · **Closed issues**: 292 · **Open issues**: 3 · **Commits**: 2845
+- **Releases**: 168 · **Merged PRs**: 406 · **Open PRs**: 3 · **Closed issues**: 294 · **Open issues**: 1 · **Commits**: 2882
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 5 | 68 | 7 | 17 | 3 | 873 |
-| last60d | 2026-10-26 | 7 | 111 | 7 | 40 | 3 | 969 |
-| 90d | 2026-09-26 | 8 | 153 | 8 | 74 | 3 | 1655 |
-| last180d | 2026-06-28 | 24 | 290 | 10 | 169 | 3 | 2090 |
-| 360d | 2025-12-30 | 100 | 400 | 10 | 292 | 3 | 2630 |
-| last720d | 2025-01-04 | 100 | 400 | 10 | 292 | 3 | 2845 |
+| 30d | 2026-11-26 | 5 | 76 | 0 | 19 | 1 | 897 |
+| last60d | 2026-10-27 | 7 | 116 | 0 | 42 | 1 | 993 |
+| 90d | 2026-09-27 | 8 | 156 | 1 | 76 | 1 | 1679 |
+| last180d | 2026-06-29 | 24 | 295 | 3 | 169 | 1 | 2114 |
+| 360d | 2025-12-31 | 100 | 406 | 3 | 294 | 1 | 2654 |
+| last720d | 2025-01-05 | 100 | 406 | 3 | 294 | 1 | 2882 |
 
 ## Release assets
 
@@ -69,14 +69,6 @@ Total: **256,767** lines of code across **1032** files in the top 5 languages.
 | [cliamp-windows-arm64.exe](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.exe) | 64.7 MiB | `native/win/arm64` |
 | [cliamp-windows-arm64.zip](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.zip) | 20.9 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/cliamp). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.5.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cliamp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +78,4 @@ Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:43:43Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:22Z._
