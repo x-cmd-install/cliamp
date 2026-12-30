@@ -38,7 +38,7 @@ Total: **263,929** lines of code across **1061** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,870 · **Forks**: 378 · **Open issues**: 302 · **Contributors**: 156
+- **Stars**: 4,872 · **Forks**: 378 · **Open issues**: 302 · **Contributors**: 156
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **263,929** lines of code across **1061** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 5 | 77 | 2 | 22 | 4 | 889 |
-| last60d | 2026-10-30 | 7 | 121 | 2 | 46 | 4 | 1017 |
-| 90d | 2026-09-30 | 7 | 154 | 2 | 70 | 4 | 1093 |
-| last180d | 2026-07-02 | 24 | 301 | 5 | 172 | 4 | 2134 |
-| 360d | 2026-01-03 | 100 | 412 | 5 | 298 | 4 | 2682 |
-| last720d | 2025-01-08 | 100 | 412 | 5 | 298 | 4 | 2922 |
+| 30d | 2026-11-30 | 5 | 76 | 2 | 20 | 4 | 889 |
+| last60d | 2026-10-31 | 7 | 117 | 2 | 46 | 4 | 1017 |
+| 90d | 2026-10-01 | 7 | 152 | 2 | 70 | 4 | 1093 |
+| last180d | 2026-07-03 | 24 | 301 | 5 | 172 | 4 | 2134 |
+| 360d | 2026-01-04 | 100 | 412 | 5 | 298 | 4 | 2682 |
+| last720d | 2025-01-09 | 100 | 412 | 5 | 298 | 4 | 2922 |
 
 ## Release assets
 
@@ -69,14 +69,6 @@ Total: **263,929** lines of code across **1061** files in the top 5 languages.
 | [cliamp-windows-arm64.exe](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.exe) | 64.7 MiB | `native/win/arm64` |
 | [cliamp-windows-arm64.zip](https://github.com/bjarneo/cliamp/releases/download/v3.1.0/cliamp-windows-arm64.zip) | 20.9 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/cliamp). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.5.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cliamp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +78,4 @@ Install metadata for cliamp lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:24Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:02:40Z._
