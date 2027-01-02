@@ -1,0 +1,169 @@
+about:
+  description: "cliamp - Terminal music player inspired by winamp "
+  license: MIT
+  homepage: http://www.cliamp.stream
+  head: d960b8c
+  archived: false
+  latestVersion: "v3.1.0"
+  latestRelease: "v3.1.0"
+  latestPrerelease: "v2.0.0-rc.2"
+  collectedAt: 2027-01-02T05:52:41Z
+timeline:
+  created: 2026-02-24
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-20
+  lastRelease: 2026-12-20
+  lastPrerelease: 2026-08-26
+popularity:
+  star: 4882
+  watcher: 15
+  fork: 379
+  release: 168
+  contributor: 158
+  pullRequest: 569
+  issue: 303
+language:
+  Go: 8278680
+  Nix: 5688
+  Rust: 5583
+  Makefile: 2448
+  Shell: 848
+totalBytes: 8293247
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 75
+    openPR: 0
+    closedIssue: 21
+    openIssue: 0
+    commit: 899
+  last60d:
+    since: 2026-11-03
+    release: 7
+    mergedPR: 119
+    openPR: 0
+    closedIssue: 47
+    openIssue: 0
+    commit: 1027
+  last90d:
+    since: 2026-10-04
+    release: 7
+    mergedPR: 151
+    openPR: 0
+    closedIssue: 71
+    openIssue: 0
+    commit: 1103
+  last180d:
+    since: 2026-07-06
+    release: 24
+    mergedPR: 304
+    openPR: 3
+    closedIssue: 176
+    openIssue: 0
+    commit: 2144
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 415
+    openPR: 3
+    closedIssue: 303
+    openIssue: 0
+    commit: 2692
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 415
+    openPR: 3
+    closedIssue: 303
+    openIssue: 0
+    commit: 2935
+total:
+  release: 168
+  mergedPR: 415
+  openPR: 3
+  closedIssue: 303
+  openIssue: 0
+  commit: 2935
+---
+path: /home/runner/.x-repo/github.com/bjarneo/cliamp
+collectedAt: 2027-01-02T05:52:44Z
+loc:
+  Go:
+    code: 258956
+    comments: 22538
+    blanks: 21598
+    files: 1033
+  Json:
+    code: 4025
+    comments: 0
+    blanks: 0
+    files: 18
+  TypeScript:
+    code: 683
+    comments: 31
+    blanks: 20
+    files: 9
+  JavaScript:
+    code: 577
+    comments: 11
+    blanks: 12
+    files: 3
+  Sh:
+    code: 235
+    comments: 17
+    blanks: 26
+    files: 1
+  Toml:
+    code: 175
+    comments: 16
+    blanks: 4
+    files: 25
+  Nix:
+    code: 166
+    comments: 25
+    blanks: 15
+    files: 2
+  Rust:
+    code: 117
+    comments: 7
+    blanks: 15
+    files: 3
+  Svg:
+    code: 114
+    comments: 2
+    blanks: 0
+    files: 6
+  Css:
+    code: 100
+    comments: 2
+    blanks: 2
+    files: 1
+  Makefile:
+    code: 49
+    comments: 9
+    blanks: 21
+    files: 1
+  Xml:
+    code: 13
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6244
+    blanks: 2151
+    files: 48
+  Text:
+    code: 0
+    comments: 260
+    blanks: 19
+    files: 3
+total:
+  code: 265781
+  comments: 29285
+  blanks: 23984
+  files: 1154
+---
+
+---
